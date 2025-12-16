@@ -1,0 +1,161 @@
+{
+  "conditions": [
+    {
+      "id": "c01",
+      "name": "acne",
+      "aliases": ["acne", "acne vulgaris", "face acne", "pimples", "zits"],
+      "category": "inflammatory",
+      "description": "A common skin condition where pores get clogged with oil and dead skin, leading to pimples, blackheads, and cysts.",
+      "symptoms": ["red bumps", "pus-filled spots", "painful pimples", "oily skin", "blackheads", "whiteheads", "inflamed skin"],
+      "causes": ["excess oil", "clogged pores", "bacteria", "hormonal changes", "stress", "diet", "genetics"],
+      "affected_age_group": ["teenagers", "young adults", "adults"],
+      "skin_types_affected": ["oily", "combination"],
+      "severity_levels": {
+        "mild": "few small pimples or blackheads",
+        "moderate": "multiple inflamed pimples, moderate redness",
+        "severe": "deep painful cysts, scarring, nodules"
+      },
+      "home_remedies": ["gentle cleansing twice daily", "aloe vera gel", "ice for inflammation", "green tea compress", "honey mask", "tea tree oil spot treatment"],
+      "recommended_products": ["gentle cleanser", "oil-free moisturizer", "non-comedogenic sunscreen", "salicylic acid serum", "benzoyl peroxide gel"],
+      "ingredients_to_look_for": ["salicylic acid", "niacinamide", "zinc", "benzoyl peroxide", "retinoids"],
+      "ingredients_to_avoid": ["heavy oils", "alcohol", "harsh scrubs", "fragrance", "mineral oil"],
+      "daily_care_routine": {
+        "morning": ["cleanse gently", "apply toner if needed", "light moisturizer", "sunscreen SPF30+"],
+        "night": ["cleanse", "apply acne treatment serum", "moisturize oil-free"]
+      },
+      "weekly_routine": ["exfoliate gently 1-2 times", "apply clay mask 1-2 times", "deep cleanse once"],
+      "lifestyle_tips": ["avoid touching face", "clean pillowcases weekly", "manage stress with meditation", "exercise regularly", "sleep 7-8 hours"],
+      "prevention_tips": ["wash face after sweating", "avoid pore-clogging makeup", "use non-comedogenic products", "stay hydrated", "eat low-glycemic foods"],
+      "when_to_see_doctor": ["painful cysts", "scarring", "no improvement for months", "sudden severe flare-up", "persistent redness or inflammation"],
+      "myths": ["acne is caused only by dirty skin", "popping pimples helps", "makeup always worsens acne", "acne will go away only after puberty"],
+      "faqs": [
+        {"question": "can acne affect adults?", "answer": "Yes, adult acne is common, especially due to hormonal fluctuations."},
+        {"question": "does oily food cause acne?", "answer": "Diet may affect acne in some people, but oily food alone is rarely the sole cause."},
+        {"question": "should i pop pimples?", "answer": "No, popping can cause scars and infection."},
+        {"question": "can stress trigger acne?", "answer": "Yes, stress can worsen acne due to hormonal changes."},
+        {"question": "how long does it take for acne treatments to work?", "answer": "Most treatments take 6-12 weeks to show visible improvement."},
+        {"question": "are natural remedies effective?", "answer": "Some like aloe vera or honey can soothe skin, but may not replace medical treatments."},
+        {"question": "can acne leave scars?", "answer": "Yes, severe or popped acne can leave permanent scars."},
+        {"question": "can hormonal imbalance cause acne?", "answer": "Yes, hormonal fluctuations are a major cause of adult acne."},
+        {"question": "do acne treatments make skin dry?", "answer": "Some products like benzoyl peroxide may dry skin, so moisturize appropriately."},
+        {"question": "can acne come back after treatment?", "answer": "Yes, acne can recur if underlying causes are not addressed."},
+        {"question": "can makeup worsen acne?", "answer": "Only if it is comedogenic; choose non-comedogenic makeup."},
+        {"question": "does sunscreen affect acne?", "answer": "Non-comedogenic sunscreen is safe and helps prevent post-acne marks."},
+        {"question": "can acne appear on body?", "answer": "Yes, acne can occur on back, chest, and shoulders."},
+        {"question": "is acne hereditary?", "answer": "Genetics can influence susceptibility to acne."},
+        {"question": "can exercise help acne?", "answer": "Yes, regular exercise helps reduce stress, but wash sweat immediately to prevent breakouts."}
+      ]
+    },
+    {
+      "id": "c02",
+      "name": "eczema",
+      "aliases": ["eczema", "atopic dermatitis", "skin allergy", "dry itchy skin"],
+      "category": "chronic inflammatory",
+      "description": "A condition that makes skin dry, itchy, and irritated, often recurring with flare-ups.",
+      "symptoms": ["dry patches", "itching", "redness", "cracks", "scaling", "thickened skin"],
+      "causes": ["genetics", "allergens", "dry weather", "irritants", "stress", "chemical exposure"],
+      "affected_age_group": ["children", "adults", "older adults"],
+      "skin_types_affected": ["dry", "sensitive"],
+      "severity_levels": {
+        "mild": "occasional itching with small dry patches",
+        "moderate": "frequent flare-ups, redness, scaling",
+        "severe": "intense itching, cracks, bleeding, risk of infection"
+      },
+      "home_remedies": ["moisturize regularly", "oatmeal baths", "cold compress", "coconut oil", "avoid hot showers", "apply aloe vera gel"],
+      "recommended_products": ["fragrance-free moisturizer", "gentle cleanser", "barrier repair creams", "ointment-based moisturizers"],
+      "ingredients_to_look_for": ["ceramides", "colloidal oatmeal", "glycerin", "hyaluronic acid", "panthenol"],
+      "ingredients_to_avoid": ["fragrance", "alcohol", "harsh soaps", "menthol", "camphor", "synthetic dyes"],
+      "daily_care_routine": {
+        "morning": ["gentle cleanse", "moisturize generously", "apply sunscreen if exposed"],
+        "night": ["moisturize generously", "apply medicated cream if prescribed"]
+      },
+      "weekly_routine": ["avoid exfoliating", "soothing baths 2-3 times", "light moisturizing masks"],
+      "lifestyle_tips": ["wear cotton clothes", "keep nails short", "avoid scratching", "use humidifier", "reduce stress", "avoid extreme temperatures"],
+      "prevention_tips": ["identify and avoid triggers", "maintain skin moisture", "avoid hot showers", "use gentle detergents", "wear breathable fabrics"],
+      "when_to_see_doctor": ["oozing skin", "infection signs", "severe itching", "frequent flare-ups", "no improvement with home care"],
+      "myths": ["eczema is contagious", "eczema is caused by poor hygiene", "eczema only affects children"],
+      "faqs": [
+        {"question": "is eczema permanent?", "answer": "It can be managed with care and lifestyle adjustments."},
+        {"question": "does scratching help?", "answer": "No, scratching worsens eczema and can lead to infection."},
+        {"question": "can diet affect eczema?", "answer": "Some foods may trigger flares in sensitive individuals."},
+        {"question": "is eczema related to allergies?", "answer": "Often yes, allergens can worsen flare-ups."},
+        {"question": "can eczema be cured?", "answer": "There is no cure, but symptoms can be controlled."},
+        {"question": "can stress trigger eczema?", "answer": "Yes, stress can worsen flare-ups."},
+        {"question": "is bathing harmful for eczema?", "answer": "Short, lukewarm baths with gentle cleansers are safe and helpful."},
+        {"question": "can eczema affect adults?", "answer": "Yes, adult eczema is common."},
+        {"question": "are natural remedies safe?", "answer": "Yes, like oatmeal baths or coconut oil, but avoid allergens."},
+        {"question": "does climate affect eczema?", "answer": "Dry weather can worsen symptoms."},
+        {"question": "can eczema cause infection?", "answer": "Scratching or broken skin can lead to bacterial infection."},
+        {"question": "can moisturizers prevent eczema?", "answer": "Regular moisturization helps prevent flare-ups."},
+        {"question": "are steroids safe for eczema?", "answer": "Topical steroids are safe when used as prescribed."},
+        {"question": "can eczema affect sleep?", "answer": "Yes, severe itching may disturb sleep."},
+        {"question": "does eczema worsen with sweat?", "answer": "Yes, sweating can trigger irritation."}
+      ]
+    },
+    {
+      "id": "c03",
+      "name": "rosacea",
+      "aliases": ["rosacea", "facial redness", "adult acne-like rash"],
+      "category": "chronic inflammatory",
+      "description": "A skin condition causing redness, visible blood vessels, and sometimes acne-like bumps on the face.",
+      "symptoms": ["facial redness", "burning sensation", "small bumps", "visible blood vessels", "swelling"],
+      "causes": ["sensitive blood vessels", "sun exposure", "hot foods", "alcohol", "stress", "extreme temperatures"],
+      "affected_age_group": ["adults"],
+      "skin_types_affected": ["sensitive"],
+      "severity_levels": {
+        "mild": "occasional redness",
+        "moderate": "persistent redness with small bumps",
+        "severe": "thickened skin, bumps, eye involvement"
+      },
+      "home_remedies": ["cool compress", "gentle skincare", "green tea compress", "avoid triggers"],
+      "recommended_products": ["soothing cleanser", "mineral sunscreen SPF30+", "hydrating creams"],
+      "ingredients_to_look_for": ["niacinamide", "green tea", "ceramides", "panthenol"],
+      "ingredients_to_avoid": ["alcohol", "menthol", "fragrance", "strong acids", "retinoids in high concentration"],
+      "daily_care_routine": {
+        "morning": ["gentle cleanse", "moisturize", "apply mineral sunscreen"],
+        "night": ["cleanse gently", "moisturize"]
+      },
+      "weekly_routine": ["avoid harsh exfoliation", "use calming masks once"],
+      "lifestyle_tips": ["avoid spicy foods", "protect from sun", "manage stress", "limit alcohol", "avoid extreme heat or cold"],
+      "prevention_tips": ["identify triggers", "gentle products", "sun protection", "avoid overheating"],
+      "when_to_see_doctor": ["worsening redness", "eye irritation", "persistent bumps", "skin thickening"],
+      "myths": ["rosacea is acne", "rosacea only affects women", "rosacea is caused by poor hygiene"],
+      "faqs": [
+        {"question": "is rosacea curable?", "answer": "It can be controlled with treatments and lifestyle changes but not fully cured."},
+        {"question": "does sun worsen rosacea?", "answer": "Yes, sun is a major trigger."},
+        {"question": "can men get rosacea?", "answer": "Yes, both men and women can be affected."},
+        {"question": "does alcohol trigger rosacea?", "answer": "Yes, it can worsen redness and flare-ups."},
+        {"question": "can rosacea cause acne?", "answer": "It may produce acne-like bumps, but it's not true acne."},
+        {"question": "are harsh cleansers safe?", "answer": "No, they can aggravate rosacea."},
+        {"question": "can stress worsen rosacea?", "answer": "Yes, stress is a common trigger."},
+        {"question": "is rosacea genetic?", "answer": "There may be a hereditary component."},
+        {"question": "does rosacea affect eyes?", "answer": "Yes, ocular rosacea can affect eyelids and vision."},
+        {"question": "can makeup hide rosacea?", "answer": "Yes, with non-irritating, gentle makeup."}
+      ]
+    }
+  ],
+  "general_skin_questions": [
+    {"question": "what is my skin type?", "answer": "Your skin type can be oily, dry, combination, sensitive, or normal. Observe oiliness, dryness, and sensitivity."},
+    {"question": "how often should i wash my face?", "answer": "Twice daily: morning and night. Avoid over-washing as it can strip natural oils."},
+    {"question": "is sunscreen necessary every day?", "answer": "Yes, SPF protects against UV damage and premature aging, even indoors."},
+    {"question": "can stress affect skin?", "answer": "Yes, stress can trigger acne, eczema flare-ups, and dryness."},
+    {"question": "how long does skincare take to show results?", "answer": "Typically 6-12 weeks for noticeable changes."},
+    {"question": "can home remedies replace skincare products?", "answer": "They can help but may not fully replace scientifically formulated products."},
+    {"question": "is natural skincare always safe?", "answer": "No, some natural ingredients can cause allergies or irritation."},
+    {"question": "can diet affect skin?", "answer": "Yes, hydration, fruits, vegetables, and balanced nutrients improve skin health."},
+    {"question": "does smoking affect skin?", "answer": "Yes, smoking accelerates aging and worsens skin health."},
+    {"question": "can lack of sleep damage skin?", "answer": "Yes, poor sleep can lead to dullness, dark circles, and slow healing."}
+  ],
+  "emergency_warnings": [
+    "sudden severe rash with fever",
+    "rapid swelling of face or lips",
+    "non-healing bleeding skin lesion",
+    "widespread painful skin infection",
+    "intense itching with pus or oozing",
+    "eye involvement with redness and pain",
+    "skin discoloration with dizziness",
+    "burns with blisters covering large area",
+    "signs of severe allergic reaction"
+  ],
+  "disclaimer": "This chatbot provides general skin care education and basic advice only. It does not diagnose, treat, or cure medical conditions. Always consult a qualified dermatologist for serious, persistent, or worsening skin problems."
+}

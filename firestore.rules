@@ -1,0 +1,28 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // User document: only the owner can read/write
+    match /users/{userId} {
+      allow create: if request.auth != null && request.auth.uid == userId;
+      allow read, update, delete: if request.auth != null && request.auth.uid == userId;
+
+      // Predictions subcollection: only the owner can read/write
+      match /predictions/{predId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+
+    // Doctor can read patient if assigned
+    match /users/{patientId} {
+      allow read: if request.auth != null
+        && resource.data.assignedDoctorId == request.auth.uid;
+    }
+
+    // Doctor can read patient's predictions if assigned
+    match /users/{patientId}/predictions/{predId} {
+      allow read: if request.auth != null
+        && get(/databases/$(database)/documents/users/$(patientId)).data.assignedDoctorId == request.auth.uid;
+    }
+  }
+}
